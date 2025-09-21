@@ -1,4 +1,13 @@
 public class main {
+    public String getTitle() {
+        return "Some Title";
+    }
+
+    public int getSize() {
+        return 100; 
+    }
+
+
     public static void main(String[] args) {
         EBook ebook1 = new ProxyEBook("DesignPatterns.pdf");
         EBook ebook2 = new ProxyEBook("DataStructures.pdf");
