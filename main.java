@@ -1,10 +1,10 @@
 public class main {
     public String getTitle() {
-        return "Some Title";
+        return "Not Some Title";
     }
 
     public int getSize() {
-        return 100; 
+        return 200; 
     }
 
 
